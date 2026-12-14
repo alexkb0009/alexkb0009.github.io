@@ -1,6 +1,6 @@
 1:HL["/_next/static/media/ec516af01d950ed6-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:HL["/_next/static/css/a01d4cbff631e02b.css","style",{"crossOrigin":""}]
-0:["kz7w3SAl-47ajhDtjg3qE",[[["",{"children":["(portfolio)",{"children":[["slug","pointing-poker-page","d"],{"children":["__PAGE__?{\"slug\":\"pointing-poker-page\"}",{}]}]}]},"$undefined","$undefined",true],"$L3",[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/a01d4cbff631e02b.css","precedence":"next","crossOrigin":""}]],"$L4"]]]]
+0:["BTiLdMQ-e7kQFFDsiBrfX",[[["",{"children":["(portfolio)",{"children":[["slug","pointing-poker-page","d"],{"children":["__PAGE__?{\"slug\":\"pointing-poker-page\"}",{}]}]}]},"$undefined","$undefined",true],"$L3",[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/a01d4cbff631e02b.css","precedence":"next","crossOrigin":""}]],"$L4"]]]]
 5:HL["/_next/static/css/706e79a094b4a8e8.css","style",{"crossOrigin":""}]
 4:[["$","meta","0",{"charSet":"utf-8"}],["$","title","1",{"children":"Pointing Poker Page"}],["$","meta","2",{"name":"description","content":"This is some of the past work by Alex B."}],["$","meta","3",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","link","4",{"rel":"icon","href":"/favicon.ico"}],["$","meta","5",{"name":"next-size-adjust"}]]
 3:[null,"$L6",null]
